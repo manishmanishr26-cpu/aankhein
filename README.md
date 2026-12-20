@@ -2,7 +2,7 @@
 
 > *Aapke liye* — an interactive ASCII eyes visual built with pure HTML/CSS/JS.
 
- ⁠<video src="./ScreenRecording_12-21-2026 02-18-27_1.mov" controls width="100%"></video>
+⁠<video src="./ScreenRecording_12-21-2026 02-18-27_1.mov" controls width="100%"></video>
 
 **[Live Demo](https://aankhein.vercel.app/)**
 
